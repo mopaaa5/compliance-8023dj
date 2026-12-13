@@ -17,7 +17,7 @@
 | V01：D3.3 精确子条款 | **部分关闭** | D3.0 评论 #168 明确定位 Clause 179、179.11，且建议修改 179.11.2；D2.2 公开编辑材料也将组件插损挂在 179.11.2。D3.3 最终正文的精确子条款号仍待同版正文确认。 |
 | V02：组件插损参数表 | **部分关闭** | D2.2 编辑材料明确展示 Table 179–16 的旧式结构、CA-A 至 CA-D 最大值行、共享最小值行及脚注。D3.0 #168 要求把 Table 179-16 中的 `ILdd` 改为 `ILdd fit`。但 D3.3 的最终表号、表头、CA-B 行及全部脚注未能从公开同版正文确认。 |
 | V04：CA-B 类别定义 | **部分关闭** | D2.2 公开材料说明 CA-B 的预期 reach 为 1 m，但合规组件可以更长，长度本身不代表满足规范。它不是“长度等于 1 m”的硬性定义。D3.3 的正式类别定义及 CA-B 分类条件仍待核对。 |
-| V08：93A.3 拟合方法引用关系 | **部分关闭** | D3.0 评论 #168 的正式答复明确要求实施修改，并增加对 93A.3 fitted insertion loss calculation 的引用。93A.3 是 IEEE Std 802.3bj-2014 Annex 93A 的规范性部分，早于 802.3ck。D3.3 正文最终采用直接 `shall` 引用、定义性引用还是编辑性交叉引用，以及参数是否适配，仍待核对。 |
+| V08：93A.3 拟合方法引用关系 | **部分关闭** | D3.0 评论 #168 的正式答复明确要求实施修改，并增加对 93A.3 fitted insertion loss calculation 的引用。93A.3 的公开工作组资料指向 IEEE Std 802.3bj-2014 Annex 93A；其在 802.3bj-2014 官方目录中的 normative / informative 标注，2026-12-13 第五轮未能通过 IEEE SA 官方公开目录核实，暂列待核对（见 docs/step2-d33-168-implementation-check.md 第 6 节）。该方法的年代早于 802.3ck-2022。D3.3 正文最终采用直接 `shall` 引用、定义性引用还是编辑性交叉引用，以及参数是否适配，仍待核对。 |
 
 ### 本轮最重要的发现
 
@@ -139,10 +139,10 @@ D2.2 Table 179–16 中可见两条脚注/说明：
 - 标准：**IEEE Std 802.3bj-2014**；
 - 文件性质：IEEE Std 802.3-2012 的 Amendment 2；
 - 附录：**Annex 93A — Specification methods for electrical channels**；
-- 附录性质：**normative（规范性）**；
+- 附录性质：**待核对**（IEEE SA 官方公开书目页未显示 Annex 93A 的目录标注；规范性附录应在标题、目录和正文明确标注为 normative，但未取得 802.3bj-2014 的 IEEE 官方公开目录页面确认其实际标注，2026-12-13 第五轮核查，见 docs/step2-d33-168-implementation-check.md 第 6 节）；
 - 子条款：**93A.3 — Fitted insertion loss**。
 
-IEEE Std 802.3bj-2014 的目录明确标注 Annex 93A 为 normative，并将 93A.3 列为 fitted insertion loss。IEEE SA 官方书目确认 802.3bj-2014 是 100 Gb/s backplane 与 twinaxial copper cable 的修订标准。来源 S4、S5。
+93A.3 列为 fitted insertion loss 的说法来自公开工作组资料；Annex 93A 在 802.3bj-2014 官方目录中的 normative 标注未能通过 IEEE SA 官方公开目录核实，暂列待核对（2026-12-13 第五轮订正，此前正文曾断言 normative，与文末验收注口径不一致，现已对齐）。IEEE SA 官方书目确认 802.3bj-2014 是 100 Gb/s backplane 与 twinaxial copper cable 的修订标准。来源 S4、S5。
 
 因此，93A.3 不是 802.3ck 首创，也不是 dj 工作组临时创造的拟合方法。它在 2014 年的 802.3bj 中已经存在，时间上早于 802.3ck-2022。
 

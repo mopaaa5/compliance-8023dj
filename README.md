@@ -85,3 +85,7 @@ FEC 与错误统计 | ck 已有前向纠错。dj 尤其要区分具体 PHY 的�
 ## 第四轮路线图第 2 项第二小步（2026-12-12）
 
 Clause 179 CA-B 参数行、表格脚注与 93A.3 拟合引用关系核对已定稿，见 docs/step2-ca-b-row-93a3.md：V01/V02/V04/V08 均只部分关闭——D2.2 公开材料展示 Table 179-16 旧式四列结构（Description/Reference/Value/Unit，CA-A 至 CA-D 最大插损并列行、共享最小行、reach 说明与 ERL 脚注 a），CA-B 预期 reach 1 m 但合规组件可更长、长度不代表合规；D3.0 评论 #168 获 ACCEPT IN PRINCIPLE/CLOSED，明确要求 Table 179-16 与 179.11.2 的 `ILdd` 改为 `ILdd fit` 并增加 93A.3 fitted insertion loss calculation 引用，93A.3 源自 IEEE Std 802.3bj-2014 Annex 93A（早于 802.3ck，规范性标注待 IEEE 官方目录复核）；治具拟合修正评论 #238 被 REJECT，不能与 #168 混同。D3.3 最终表号/CA-B 行/脚注、引用句法（直接 shall 或经定义）、拟合参数是否适配、判定频点与上下限仍全部待核对，未填 D3.3 限值（文中 D2.2 历史数值仅描述旧表结构）。下一小步仍停留在本项内：取得可合法公开核验的 D3.3 Clause 179.11 与表格编辑记录，逐行比对 #168 是否落实。
+
+## 第五轮路线图第 2 项第三小步（2026-12-13）
+
+D3.0 评论 #168 后续落实核查已定稿，见 docs/step2-d33-168-implementation-check.md：D3.1 R1-11（Cl 179 / SC 179.11.2，官方评议 PDF 原文已复核）直接确认 179.11.2 已出现 cable assembly fitted insertion loss 的规范性 shall 要求并使用 93A.3 procedure，即 #168 三项要求中「正文同步改 ILdd fit」与「增加 93A.3 引用」在 D3.1 已见落实证据；但 R1-11 答复状态仍为 W（Written）未 Closed，且 Table 179-16 表行落实未见直接证据，D3.2/D3.3 公开评议答复未检出同一参数行的后续确认（D3.2 的 179B 治具 accounting 条目 R2-55/R2-100 与 CA 本体要求分开），D3.3 最终表号/CA-B 行/脚注/引用句法/拟合参数/判定频点与限值仍全部待核对，未填数，D3.1 参数仅记为草案讨论对象。Annex 93A 的 normative 标注未能通过 IEEE SA 官方公开目录核实，docs/step2-ca-b-row-93a3.md 正文 V08 行与 3.1 节断言已降为待核对、口径对齐。V01/V02/V04/V08 仍部分关闭（V08 证据增强）。下一小步仍停留在本项内：若取得合法公开的 D3.3 Clause 179 正文或官方编辑差异记录则逐字核对表行/正文/引用，否则保持「D3.1 已见、D3.3 未见直接证据」不推断，可转核 R1-11 Written 状态的后续关闭记录。
