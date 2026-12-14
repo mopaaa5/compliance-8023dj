@@ -291,7 +291,7 @@ D3.0 评论答复使用的是“adding a reference to the fitted insertion loss 
 2. 不用评论提案中的 Suggested Remedy 替代正式答复。
 3. 不把 `ACCEPT IN PRINCIPLE` 自动等同于正文已正确实施。
 4. 不把一个公开来源的数字标为二源核实。
-5. 不把 93A.3 在 802.3bj 中的规范性，自动推导成它在 D3.3 中的引用句法和适用参数。
+5. 不把 93A.3 在 802.3bj 中的来源、目录标注或方法内容，自动推导成它在 P802.3dj/D3.3 中的引用句法、规范效力和适用参数；这些事项均须分别依据可核验的同版正文或官方编辑记录确认。（2026-12-14 第六轮按 docs/step2-r1-11-closure-check.md 第 8 节替换，不再预设 Annex 93A 规范性标注。）
 6. 不把治具拟合/修正提案 #238 的拒绝，与组件 fitted insertion loss 的接受 #168 混为一谈。
 
 ---

@@ -89,3 +89,7 @@ Clause 179 CA-B 参数行、表格脚注与 93A.3 拟合引用关系核对已定
 ## 第五轮路线图第 2 项第三小步（2026-12-13）
 
 D3.0 评论 #168 后续落实核查已定稿，见 docs/step2-d33-168-implementation-check.md：D3.1 R1-11（Cl 179 / SC 179.11.2，官方评议 PDF 原文已复核）直接确认 179.11.2 已出现 cable assembly fitted insertion loss 的规范性 shall 要求并使用 93A.3 procedure，即 #168 三项要求中「正文同步改 ILdd fit」与「增加 93A.3 引用」在 D3.1 已见落实证据；但 R1-11 答复状态仍为 W（Written）未 Closed，且 Table 179-16 表行落实未见直接证据，D3.2/D3.3 公开评议答复未检出同一参数行的后续确认（D3.2 的 179B 治具 accounting 条目 R2-55/R2-100 与 CA 本体要求分开），D3.3 最终表号/CA-B 行/脚注/引用句法/拟合参数/判定频点与限值仍全部待核对，未填数，D3.1 参数仅记为草案讨论对象。Annex 93A 的 normative 标注未能通过 IEEE SA 官方公开目录核实，docs/step2-ca-b-row-93a3.md 正文 V08 行与 3.1 节断言已降为待核对、口径对齐。V01/V02/V04/V08 仍部分关闭（V08 证据增强）。下一小步仍停留在本项内：若取得合法公开的 D3.3 Clause 179 正文或官方编辑差异记录则逐字核对表行/正文/引用，否则保持「D3.1 已见、D3.3 未见直接证据」不推断，可转核 R1-11 Written 状态的后续关闭记录。
+
+## 第六轮路线图第 2 项第四小步（2026-12-14）
+
+D3.1 评论 R1-11 的 Written 状态后续关闭核查已定稿，见 docs/step2-r1-11-closure-check.md：D3.1 final responses（2026-07-16）与 closed-comments snapshot（2026-07-14）中 R1-11 均为 ACCEPT IN PRINCIPLE、Response Status W；后续检索 D3.1 unsatisfied、D3.2 closed-comments 与 final responses、D3.3 索引所列 final responses，均未检出 R1-11 转为 C 的公开记录，台账记为「未检出后续公开关闭记录（last publicly observed status = W）」，不推断已关闭。D3.3 索引所列 PDF 首页自标 D3.2 third SA recirculation（R3-1 至 R3-8），不构成 D3.3 Clause 179 正文证据；本轮亦未找到可合法公开核验的 D3.3 Clause 179 正文或官方编辑差异记录。R2-55/R2-100 仍为 179B 治具 accounting，与 CA 本体 R1-11 分开；D3.3 表号/行/脚注/频点/参数/限值未填。docs/step2-ca-b-row-93a3.md 第 5 节预设 Annex 93A 规范性的措辞尾巴已按新文档第 8 节替换句清除。下一小步仍停留在本项内：只查 Task Force 会议纪要或后续编辑状态报告中 R1-11 / fitted IL 的明确关闭记录；若无公开记录，保留 W 最后可见状态。
