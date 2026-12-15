@@ -93,3 +93,7 @@ D3.0 评论 #168 后续落实核查已定稿，见 docs/step2-d33-168-implementa
 ## 第六轮路线图第 2 项第四小步（2026-12-14）
 
 D3.1 评论 R1-11 的 Written 状态后续关闭核查已定稿，见 docs/step2-r1-11-closure-check.md：D3.1 final responses（2026-07-16）与 closed-comments snapshot（2026-07-14）中 R1-11 均为 ACCEPT IN PRINCIPLE、Response Status W；后续检索 D3.1 unsatisfied、D3.2 closed-comments 与 final responses、D3.3 索引所列 final responses，均未检出 R1-11 转为 C 的公开记录，台账记为「未检出后续公开关闭记录（last publicly observed status = W）」，不推断已关闭。D3.3 索引所列 PDF 首页自标 D3.2 third SA recirculation（R3-1 至 R3-8），不构成 D3.3 Clause 179 正文证据；本轮亦未找到可合法公开核验的 D3.3 Clause 179 正文或官方编辑差异记录。R2-55/R2-100 仍为 179B 治具 accounting，与 CA 本体 R1-11 分开；D3.3 表号/行/脚注/频点/参数/限值未填。docs/step2-ca-b-row-93a3.md 第 5 节预设 Annex 93A 规范性的措辞尾巴已按新文档第 8 节替换句清除。下一小步仍停留在本项内：只查 Task Force 会议纪要或后续编辑状态报告中 R1-11 / fitted IL 的明确关闭记录；若无公开记录，保留 W 最后可见状态。
+
+## 第七轮路线图第 2 项第五小步（2026-12-15）
+
+TF 会议纪要/编辑状态对 R1-11 的公开证据核查已定稿，见 docs/step2-tf-minutes-r1-11-check.md：逐份打开并逐词检索 2026 年 7 月、9 月、10 月 TF 纪要与 chief editor 报告、7 月 electrical-topics 演示、11 月 opening report 及 IEEE 802 LMSC Clause 12 报告，均未检出 R1-11 / 179.11.2 / fitted insertion loss / ILdd fit / 93A.3 的单条关闭或落稿记录（cable assembly 仅编辑职责目录命中，7 月插损仅治具 MTF 主题）；9 月纪要的 “all comments were resolved” 并批准生成 D3.3、10 月主编报告的第三次复审 8 条 out of scope、Clause 12 的 “No changes have been made” 均为整体流程句，不能外推 R1-11 已关闭。台账继续保持 last publicly observed status = W，D3.3 表号/行/脚注/频点/参数/限值未填。Mop Five 独立下载官方 PDF 复核六份关键文件，页数与六词零命中一致。下一小步：暂停 R1-11 关闭子线，等合法公开 D3.3 正文/正式出版编辑差异/逐条状态表；第 2 项内转入口 A（COM/ERL 与 CA fitted IL 交叉引用关系图）或入口 B（CA 类别与 TP1–TP4/连接器/治具边界地图），均不填数。
